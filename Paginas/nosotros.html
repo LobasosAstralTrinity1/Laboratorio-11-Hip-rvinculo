@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nosotros - Lobasos Gaming</title>
+
+    <style>
+        body{
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #000, #121212);
+            color: white;
+        }
+
+        header{
+            background: rgba(0,0,0,0.7);
+            backdrop-filter: blur(6px);
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-bottom: 2px solid #00eaff;
+        }
+
+        header img{
+            height: 60px;
+            margin-right: 10px;
+        }
+
+        header h1{
+            font-size: 2.2rem;
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        nav{
+            text-align: center;
+            padding: 15px;
+            background: #111;
+            border-bottom: 1px solid #00d9ff;
+        }
+
+        nav a{
+            color: #00eaff;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover{
+            text-shadow: 0 0 10px #00eaff;
+        }
+
+        .contenedor{
+            width: 90%;
+            max-width: 1000px;
+            margin: 40px auto;
+        }
+
+        h2{
+            text-align: center;
+            font-size: 2.4rem;
+            margin-bottom: 25px;
+            text-shadow: 0 0 12px #00eaff;
+        }
+
+        .seccion{
+            background: #141414;
+            padding: 25px;
+            border-radius: 12px;
+            border: 2px solid #00eaff;
+            box-shadow: 0 0 15px #00eaff55;
+            margin-bottom: 30px;
+            transition: .3s;
+        }
+
+        .seccion:hover{
+            transform: translateY(-6px);
+            box-shadow: 0 0 18px #00eaff;
+        }
+
+        .seccion h3{
+            color: #00eaff;
+            font-size: 1.8rem;
+            margin-bottom: 12px;
+        }
+
+        .seccion p{
+            color: #ddd;
+            line-height: 1.6rem;
+        }
+
+        .equipo{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+
+        .card{
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            border: 2px solid #00eaff;
+            transition: 0.3s;
+        }
+
+        .card:hover{
+            transform: translateY(-7px);
+            box-shadow: 0 0 15px #00eaff;
+        }
+
+        .card img{
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 10px;
+        }
+
+        .card h4{
+            margin: 5px 0;
+            font-size: 1.3rem;
+            color: #00eaff;
+        }
+
+        .card p{
+            font-size: 0.9rem;
+            color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="/Imagen/Logo de Lobasos Gaming.png" alt="Lobasos Gaming Logo">
+        <h1>Lobasos Gaming</h1>
+    </header>
+
+    
+
+    <div class="contenedor">
+        <h2>Sobre Nosotros</h2>
+
+        <div class="seccion">
+            <h3>Nuestra Historia</h3>
+            <p>
+                Lobasos Gaming nació con una visión clara: crear una comunidad donde la tecnología,
+                los videojuegos y el estilo se unan para formar algo épico.  
+                Desde nuestros inicios hemos trabajado para ofrecer productos, servicios y experiencias nivel élite.
+            </p>
+        </div>
+
+        <div class="seccion">
+            <h3>Misión</h3>
+            <p>
+                Inspirar y equipar a los jugadores y creadores con herramientas, setups y diseños de calidad profesional,
+                siempre manteniendo un estilo único y auténtico.
+            </p>
+        </div>
+
+        <div class="seccion">
+            <h3>Visión</h3>
+            <p>
+                Convertirnos en el mayor referente gamer de la región, destacando por innovación,
+                calidad y una estética que represente al lobo dominante de la noche.
+            </p>
+        </div>
+
+        <h2>Nuestro Equipo</h2>
+
+        <div class="equipo">
+
+            <div class="card">
+                <img src="/Imagen/Logo1.png">
+                <h4>Líder Alpha</h4>
+                <p>Fundador - Director General</p>
+            </div>
+
+            <div class="card">
+                <img src="/Imagen/Logo2.png">
+                <h4>Creativo Omega</h4>
+                <p>Diseñador de Logos & Branding</p>
+            </div>
+
+            <div class="card">
+                <img src="/Imagen/Logo3.png">
+                <h4>Tecnólogo Beta</h4>
+                <p>Especialista en Hardware & Setups</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

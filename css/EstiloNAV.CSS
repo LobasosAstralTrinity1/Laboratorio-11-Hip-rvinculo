@@ -1,0 +1,23 @@
+.nav {
+    display: flex;
+    align-items: center;
+    background: orange;
+    padding: 10px 20px;
+}
+
+.logo {
+    width: 60px;      /* Ajusta el tamaño aquí */
+    height: auto;
+    margin-right: 20px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav li {
+    cursor: pointer;
+    font-weight: bold;
+}

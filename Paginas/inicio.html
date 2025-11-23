@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Lobasos Gaming</title>
+
+    <style>
+        /* Fondo épico estilo ciber-lobo */
+        body {
+            margin: 0;
+            font-family: 'Orbitron', sans-serif;
+            background: radial-gradient(circle at center, #0a0f1f 0%, #000000 80%);
+            color: white;
+        }
+
+        /* Sección principal */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: url('Imagen/lobo.png');
+            background-size: 500px;
+            background-repeat: no-repeat;
+            background-position: center 120px;
+            animation: pulse 5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {opacity: 0.75;}
+            50% {opacity: 1;}
+            100% {opacity: 0.75;}
+        }
+
+        /* Título Legendario */
+        .hero h1 {
+            font-size: 65px;
+            color: #00eaff;
+            text-shadow: 0 0 20px #00eaff;
+            letter-spacing: 4px;
+        }
+
+        /* Subtítulo */
+        .hero p {
+            font-size: 22px;
+            margin-top: -10px;
+            color: #7ee9ff;
+            text-shadow: 0 0 8px #00eaff;
+        }
+
+        /* Botón mítico */
+        .btn {
+            margin-top: 40px;
+            padding: 15px 40px;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background: #00eaff;
+            color: #000;
+            font-weight: bold;
+            box-shadow: 0 0 15px #00eaff;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #0ef;
+            box-shadow: 0 0 25px #00eaff;
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- SECCIÓN HERO MITICA -->
+    <section class="hero">
+        <h1>LOBASOS GAMING</h1>
+        <p>Donde los lobos dominan la noche</p>
+        <a href="producto.html">
+            <button class="btn">Entrar al Reino</button>
+        </a>
+    </section>
+
+</body>
+</html>
